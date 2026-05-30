@@ -1,0 +1,6638 @@
+{
+  "bookId": "book_003",
+  "chapterId": "chapter_006",
+  "chapterTitle": "The Smokey Mirror",
+  "chapterIndex": 5,
+  "sentences": [
+    {
+      "sentenceId": "s_001",
+      "originalText": "T HREE THOUSAND YEARS AGO, THERE WAS A HUMAN just like you and me who lived near a city surrounded by mountains.",
+      "words": [
+        {
+          "id": "w_001",
+          "text": "T",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_002",
+          "text": "HREE",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_003",
+          "text": "THOUSAND",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_004",
+          "text": "YEARS",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_005",
+          "text": "AGO",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_006",
+          "text": "THERE",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_007",
+          "text": "WAS",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_008",
+          "text": "A",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_009",
+          "text": "HUMAN",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_010",
+          "text": "just",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_011",
+          "text": "like",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_012",
+          "text": "you",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_013",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_014",
+          "text": "me",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_015",
+          "text": "who",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_016",
+          "text": "lived",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_017",
+          "text": "near",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_018",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_019",
+          "text": "city",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_020",
+          "text": "surrounded",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_021",
+          "text": "by",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_022",
+          "text": "mountains",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_002",
+      "originalText": "The human was studying to become a medicine man, to learn the knowledge of his ancestors, but he didn't completely agree with everything he was learning.",
+      "words": [
+        {
+          "id": "w_023",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_024",
+          "text": "human",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_025",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_026",
+          "text": "studying",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_027",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_028",
+          "text": "become",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_029",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_030",
+          "text": "medicine",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_031",
+          "text": "man",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_032",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_033",
+          "text": "learn",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_034",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_035",
+          "text": "knowledge",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_036",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_037",
+          "text": "his",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_038",
+          "text": "ancestors",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_039",
+          "text": "but",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_040",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_041",
+          "text": "didn't",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_042",
+          "text": "completely",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_043",
+          "text": "agree",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_044",
+          "text": "with",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_045",
+          "text": "everything",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_046",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_047",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_048",
+          "text": "learning",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_003",
+      "originalText": "In his heart, he felt there must be something more.",
+      "words": [
+        {
+          "id": "w_049",
+          "text": "In",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_050",
+          "text": "his",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_051",
+          "text": "heart",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_052",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_053",
+          "text": "felt",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_054",
+          "text": "there",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_055",
+          "text": "must",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_056",
+          "text": "be",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_057",
+          "text": "something",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_058",
+          "text": "more",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_004",
+      "originalText": "One day, as he slept in a cave, he dreamed that he saw his own body sleeping.",
+      "words": [
+        {
+          "id": "w_059",
+          "text": "One",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_060",
+          "text": "day",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_061",
+          "text": "as",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_062",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_063",
+          "text": "slept",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_064",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_065",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_066",
+          "text": "cave",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_067",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_068",
+          "text": "dreamed",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_069",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_070",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_071",
+          "text": "saw",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_072",
+          "text": "his",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_073",
+          "text": "own",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_074",
+          "text": "body",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_075",
+          "text": "sleeping",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_005",
+      "originalText": "He came out of the cave on the night of a new moon.",
+      "words": [
+        {
+          "id": "w_076",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_077",
+          "text": "came",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_078",
+          "text": "out",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_079",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_080",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_081",
+          "text": "cave",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_082",
+          "text": "on",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_083",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_084",
+          "text": "night",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_085",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_086",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_087",
+          "text": "new",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_088",
+          "text": "moon",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_006",
+      "originalText": "The sky was clear, and he could see millions of stars.",
+      "words": [
+        {
+          "id": "w_089",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_090",
+          "text": "sky",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_091",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_092",
+          "text": "clear",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_093",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_094",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_095",
+          "text": "could",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_096",
+          "text": "see",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_097",
+          "text": "millions",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_098",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_099",
+          "text": "stars",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_007",
+      "originalText": "Then something happened inside of him that transformed his life forever.",
+      "words": [
+        {
+          "id": "w_100",
+          "text": "Then",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_101",
+          "text": "something",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_102",
+          "text": "happened",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_103",
+          "text": "inside",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_104",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_105",
+          "text": "him",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_106",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_107",
+          "text": "transformed",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_108",
+          "text": "his",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_109",
+          "text": "life",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_110",
+          "text": "forever",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_008",
+      "originalText": "He looked at his hands, he felt his body, and he heard his own voice say, \"Iam made of light; Iam made of stars.\"",
+      "words": [
+        {
+          "id": "w_111",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_112",
+          "text": "looked",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_113",
+          "text": "at",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_114",
+          "text": "his",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_115",
+          "text": "hands",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_116",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_117",
+          "text": "felt",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_118",
+          "text": "his",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_119",
+          "text": "body",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_120",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_121",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_122",
+          "text": "heard",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_123",
+          "text": "his",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_124",
+          "text": "own",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_125",
+          "text": "voice",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_126",
+          "text": "say",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_127",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_128",
+          "text": "Iam",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_129",
+          "text": "made",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_130",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_131",
+          "text": "light",
+          "suffix": "; ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_132",
+          "text": "Iam",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_133",
+          "text": "made",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_134",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_135",
+          "text": "stars",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_136",
+          "text": "\"",
+          "suffix": "",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_009",
+      "originalText": "He looked at the stars again, and he realized that it's not the stars that create light, but rather light that creates the stars.",
+      "words": [
+        {
+          "id": "w_137",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_138",
+          "text": "looked",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_139",
+          "text": "at",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_140",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_141",
+          "text": "stars",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_142",
+          "text": "again",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_143",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_144",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_145",
+          "text": "realized",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_146",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_147",
+          "text": "it's",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_148",
+          "text": "not",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_149",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_150",
+          "text": "stars",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_151",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_152",
+          "text": "create",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_153",
+          "text": "light",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_154",
+          "text": "but",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_155",
+          "text": "rather",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_156",
+          "text": "light",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_157",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_158",
+          "text": "creates",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_159",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_160",
+          "text": "stars",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_010",
+      "originalText": "\"Everything is made of light,\" he said, \"and the space in-between isn't empty.\" And he knew that everything that exists is one living being, and that light is the messenger of life, because it is alive and contains all information.",
+      "words": [
+        {
+          "id": "w_161",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_162",
+          "text": "Everything",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_163",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_164",
+          "text": "made",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_165",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_166",
+          "text": "light",
+          "suffix": ",",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_167",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_168",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_169",
+          "text": "said",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_170",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_171",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_172",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_173",
+          "text": "space",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_174",
+          "text": "in-between",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_175",
+          "text": "isn't",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_176",
+          "text": "empty",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_177",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_178",
+          "text": "And",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_179",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_180",
+          "text": "knew",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_181",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_182",
+          "text": "everything",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_183",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_184",
+          "text": "exists",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_185",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_186",
+          "text": "one",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_187",
+          "text": "living",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_188",
+          "text": "being",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_189",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_190",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_191",
+          "text": "light",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_192",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_193",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_194",
+          "text": "messenger",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_195",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_196",
+          "text": "life",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_197",
+          "text": "because",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_198",
+          "text": "it",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_199",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_200",
+          "text": "alive",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_201",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_202",
+          "text": "contains",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_203",
+          "text": "all",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_204",
+          "text": "information",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_011",
+      "originalText": "Then he realized that although he was made of stars, he was not those stars.",
+      "words": [
+        {
+          "id": "w_205",
+          "text": "Then",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_206",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_207",
+          "text": "realized",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_208",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_209",
+          "text": "although",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_210",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_211",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_212",
+          "text": "made",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_213",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_214",
+          "text": "stars",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_215",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_216",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_217",
+          "text": "not",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_218",
+          "text": "those",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_219",
+          "text": "stars",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_012",
+      "originalText": "\"Iam in-between the stars,\" he thought.",
+      "words": [
+        {
+          "id": "w_220",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_221",
+          "text": "Iam",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_222",
+          "text": "in-between",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_223",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_224",
+          "text": "stars",
+          "suffix": ",",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_225",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_226",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_227",
+          "text": "thought",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_013",
+      "originalText": "So he called the stars the tonal and the light between the stars the nagual, and he knew that what created the harmony and space between the two is Life or Intent.",
+      "words": [
+        {
+          "id": "w_228",
+          "text": "So",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_229",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_230",
+          "text": "called",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_231",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_232",
+          "text": "stars",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_233",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_234",
+          "text": "tonal",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_235",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_236",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_237",
+          "text": "light",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_238",
+          "text": "between",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_239",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_240",
+          "text": "stars",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_241",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_242",
+          "text": "nagual",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_243",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_244",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_245",
+          "text": "knew",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_246",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_247",
+          "text": "what",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_248",
+          "text": "created",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_249",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_250",
+          "text": "harmony",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_251",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_252",
+          "text": "space",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_253",
+          "text": "between",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_254",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_255",
+          "text": "two",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_256",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_257",
+          "text": "Life",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_258",
+          "text": "or",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_259",
+          "text": "Intent",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_014",
+      "originalText": "Without Life, the tonal and the nagual could not exist.",
+      "words": [
+        {
+          "id": "w_260",
+          "text": "Without",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_261",
+          "text": "Life",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_262",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_263",
+          "text": "tonal",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_264",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_265",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_266",
+          "text": "nagual",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_267",
+          "text": "could",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_268",
+          "text": "not",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_269",
+          "text": "exist",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_015",
+      "originalText": "Life is the force of the absolute, the supreme, the Creator who creates everything.",
+      "words": [
+        {
+          "id": "w_270",
+          "text": "Life",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_271",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_272",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_273",
+          "text": "force",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_274",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_275",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_276",
+          "text": "absolute",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_277",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_278",
+          "text": "supreme",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_279",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_280",
+          "text": "Creator",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_281",
+          "text": "who",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_282",
+          "text": "creates",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_283",
+          "text": "everything",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_016",
+      "originalText": "This is what he discovered: Everything in existence is a manifestation of the one living being we call God.",
+      "words": [
+        {
+          "id": "w_284",
+          "text": "This",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_285",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_286",
+          "text": "what",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_287",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_288",
+          "text": "discovered",
+          "suffix": ": ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_289",
+          "text": "Everything",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_290",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_291",
+          "text": "existence",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_292",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_293",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_294",
+          "text": "manifestation",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_295",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_296",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_297",
+          "text": "one",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_298",
+          "text": "living",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_299",
+          "text": "being",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_300",
+          "text": "we",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_301",
+          "text": "call",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_302",
+          "text": "God",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_017",
+      "originalText": "Everything is God.",
+      "words": [
+        {
+          "id": "w_303",
+          "text": "Everything",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_304",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_305",
+          "text": "God",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_018",
+      "originalText": "And he came to the conclusion that human perception is merely light perceiving light.",
+      "words": [
+        {
+          "id": "w_306",
+          "text": "And",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_307",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_308",
+          "text": "came",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_309",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_310",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_311",
+          "text": "conclusion",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_312",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_313",
+          "text": "human",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_314",
+          "text": "perception",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_315",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_316",
+          "text": "merely",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_317",
+          "text": "light",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_318",
+          "text": "perceiving",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_319",
+          "text": "light",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_019",
+      "originalText": "He also saw that matter is a mirror -- everything is a mirror that reflects light and creates images of that light -- and the world of illusion, the Dream, is just like smoke which doesn't allow us to see what we really are.",
+      "words": [
+        {
+          "id": "w_320",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_321",
+          "text": "also",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_322",
+          "text": "saw",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_323",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_324",
+          "text": "matter",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_325",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_326",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_327",
+          "text": "mirror",
+          "suffix": " -- ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_328",
+          "text": "everything",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_329",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_330",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_331",
+          "text": "mirror",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_332",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_333",
+          "text": "reflects",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_334",
+          "text": "light",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_335",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_336",
+          "text": "creates",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_337",
+          "text": "images",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_338",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_339",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_340",
+          "text": "light",
+          "suffix": " -- ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_341",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_342",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_343",
+          "text": "world",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_344",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_345",
+          "text": "illusion",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_346",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_347",
+          "text": "Dream",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_348",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_349",
+          "text": "just",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_350",
+          "text": "like",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_351",
+          "text": "smoke",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_352",
+          "text": "which",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_353",
+          "text": "doesn't",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_354",
+          "text": "allow",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_355",
+          "text": "us",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_356",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_357",
+          "text": "see",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_358",
+          "text": "what",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_359",
+          "text": "we",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_360",
+          "text": "really",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_361",
+          "text": "are",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_020",
+      "originalText": "\"The real us is pure love, pure light,\" he said.",
+      "words": [
+        {
+          "id": "w_362",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_363",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_364",
+          "text": "real",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_365",
+          "text": "us",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_366",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_367",
+          "text": "pure",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_368",
+          "text": "love",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_369",
+          "text": "pure",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_370",
+          "text": "light",
+          "suffix": ",",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_371",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_372",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_373",
+          "text": "said",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_021",
+      "originalText": "This realization changed his life.",
+      "words": [
+        {
+          "id": "w_374",
+          "text": "This",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_375",
+          "text": "realization",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_376",
+          "text": "changed",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_377",
+          "text": "his",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_378",
+          "text": "life",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_022",
+      "originalText": "Once he knew what he really was, he looked around at other humans and the rest of nature, and he was amazed at what he saw.",
+      "words": [
+        {
+          "id": "w_379",
+          "text": "Once",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_380",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_381",
+          "text": "knew",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_382",
+          "text": "what",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_383",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_384",
+          "text": "really",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_385",
+          "text": "was",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_386",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_387",
+          "text": "looked",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_388",
+          "text": "around",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_389",
+          "text": "at",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_390",
+          "text": "other",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_391",
+          "text": "humans",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_392",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_393",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_394",
+          "text": "rest",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_395",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_396",
+          "text": "nature",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_397",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_398",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_399",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_400",
+          "text": "amazed",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_401",
+          "text": "at",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_402",
+          "text": "what",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_403",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_404",
+          "text": "saw",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_023",
+      "originalText": "He saw himself in everything -- in every human, in every animal, in every tree, in the water, in the rain, in the clouds, in the earth.",
+      "words": [
+        {
+          "id": "w_405",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_406",
+          "text": "saw",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_407",
+          "text": "himself",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_408",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_409",
+          "text": "everything",
+          "suffix": " -- ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_410",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_411",
+          "text": "every",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_412",
+          "text": "human",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_413",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_414",
+          "text": "every",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_415",
+          "text": "animal",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_416",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_417",
+          "text": "every",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_418",
+          "text": "tree",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_419",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_420",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_421",
+          "text": "water",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_422",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_423",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_424",
+          "text": "rain",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_425",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_426",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_427",
+          "text": "clouds",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_428",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_429",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_430",
+          "text": "earth",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_024",
+      "originalText": "And he saw that Life mixed the tonal and the nagual in different ways to create billions of manifestations of Life.",
+      "words": [
+        {
+          "id": "w_431",
+          "text": "And",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_432",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_433",
+          "text": "saw",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_434",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_435",
+          "text": "Life",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_436",
+          "text": "mixed",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_437",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_438",
+          "text": "tonal",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_439",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_440",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_441",
+          "text": "nagual",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_442",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_443",
+          "text": "different",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_444",
+          "text": "ways",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_445",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_446",
+          "text": "create",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_447",
+          "text": "billions",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_448",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_449",
+          "text": "manifestations",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_450",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_451",
+          "text": "Life",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_025",
+      "originalText": "In those few moments he comprehended everything.",
+      "words": [
+        {
+          "id": "w_452",
+          "text": "In",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_453",
+          "text": "those",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_454",
+          "text": "few",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_455",
+          "text": "moments",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_456",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_457",
+          "text": "comprehended",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_458",
+          "text": "everything",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_026",
+      "originalText": "He was very excited, and his heart was filled with peace.",
+      "words": [
+        {
+          "id": "w_459",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_460",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_461",
+          "text": "very",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_462",
+          "text": "excited",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_463",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_464",
+          "text": "his",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_465",
+          "text": "heart",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_466",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_467",
+          "text": "filled",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_468",
+          "text": "with",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_469",
+          "text": "peace",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_027",
+      "originalText": "He could hardly wait to tell his people what he had discovered.",
+      "words": [
+        {
+          "id": "w_470",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_471",
+          "text": "could",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_472",
+          "text": "hardly",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_473",
+          "text": "wait",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_474",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_475",
+          "text": "tell",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_476",
+          "text": "his",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_477",
+          "text": "people",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_478",
+          "text": "what",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_479",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_480",
+          "text": "had",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_481",
+          "text": "discovered",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_028",
+      "originalText": "But there were no words to explain it.",
+      "words": [
+        {
+          "id": "w_482",
+          "text": "But",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_483",
+          "text": "there",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_484",
+          "text": "were",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_485",
+          "text": "no",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_486",
+          "text": "words",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_487",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_488",
+          "text": "explain",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_489",
+          "text": "it",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_029",
+      "originalText": "He tried to tell the others, but they could not understand.",
+      "words": [
+        {
+          "id": "w_490",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_491",
+          "text": "tried",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_492",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_493",
+          "text": "tell",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_494",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_495",
+          "text": "others",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_496",
+          "text": "but",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_497",
+          "text": "they",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_498",
+          "text": "could",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_499",
+          "text": "not",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_500",
+          "text": "understand",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_030",
+      "originalText": "They could see that he had changed, that something beautiful was radiating from his eyes and his voice.",
+      "words": [
+        {
+          "id": "w_501",
+          "text": "They",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_502",
+          "text": "could",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_503",
+          "text": "see",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_504",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_505",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_506",
+          "text": "had",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_507",
+          "text": "changed",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_508",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_509",
+          "text": "something",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_510",
+          "text": "beautiful",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_511",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_512",
+          "text": "radiating",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_513",
+          "text": "from",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_514",
+          "text": "his",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_515",
+          "text": "eyes",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_516",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_517",
+          "text": "his",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_518",
+          "text": "voice",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_031",
+      "originalText": "They noticed that he no longer had judgment about anything or anyone.",
+      "words": [
+        {
+          "id": "w_519",
+          "text": "They",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_520",
+          "text": "noticed",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_521",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_522",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_523",
+          "text": "no",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_524",
+          "text": "longer",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_525",
+          "text": "had",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_526",
+          "text": "judgment",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_527",
+          "text": "about",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_528",
+          "text": "anything",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_529",
+          "text": "or",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_530",
+          "text": "anyone",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_032",
+      "originalText": "He was no longer like anyone else.",
+      "words": [
+        {
+          "id": "w_531",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_532",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_533",
+          "text": "no",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_534",
+          "text": "longer",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_535",
+          "text": "like",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_536",
+          "text": "anyone",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_537",
+          "text": "else",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_033",
+      "originalText": "He could understand everyone very well, but no one could understand him.",
+      "words": [
+        {
+          "id": "w_538",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_539",
+          "text": "could",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_540",
+          "text": "understand",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_541",
+          "text": "everyone",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_542",
+          "text": "very",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_543",
+          "text": "well",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_544",
+          "text": "but",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_545",
+          "text": "no",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_546",
+          "text": "one",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_547",
+          "text": "could",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_548",
+          "text": "understand",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_549",
+          "text": "him",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_034",
+      "originalText": "They believed that he was an incarnation of God, and he smiled when he heard this and he said, \"It is true.",
+      "words": [
+        {
+          "id": "w_550",
+          "text": "They",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_551",
+          "text": "believed",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_552",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_553",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_554",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_555",
+          "text": "an",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_556",
+          "text": "incarnation",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_557",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_558",
+          "text": "God",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_559",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_560",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_561",
+          "text": "smiled",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_562",
+          "text": "when",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_563",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_564",
+          "text": "heard",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_565",
+          "text": "this",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_566",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_567",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_568",
+          "text": "said",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_569",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_570",
+          "text": "It",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_571",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_572",
+          "text": "true",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_035",
+      "originalText": "Iam God.",
+      "words": [
+        {
+          "id": "w_573",
+          "text": "Iam",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_574",
+          "text": "God",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_036",
+      "originalText": "But you are also God.",
+      "words": [
+        {
+          "id": "w_575",
+          "text": "But",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_576",
+          "text": "you",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_577",
+          "text": "are",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_578",
+          "text": "also",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_579",
+          "text": "God",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_037",
+      "originalText": "We are the same, you and I.",
+      "words": [
+        {
+          "id": "w_580",
+          "text": "We",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_581",
+          "text": "are",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_582",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_583",
+          "text": "same",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_584",
+          "text": "you",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_585",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_586",
+          "text": "I",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_038",
+      "originalText": "We are images of light.",
+      "words": [
+        {
+          "id": "w_587",
+          "text": "We",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_588",
+          "text": "are",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_589",
+          "text": "images",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_590",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_591",
+          "text": "light",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_039",
+      "originalText": "We are God.\" But still the people didn't understand him.",
+      "words": [
+        {
+          "id": "w_592",
+          "text": "We",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_593",
+          "text": "are",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_594",
+          "text": "God",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_595",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_596",
+          "text": "But",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_597",
+          "text": "still",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_598",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_599",
+          "text": "people",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_600",
+          "text": "didn't",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_601",
+          "text": "understand",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_602",
+          "text": "him",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_040",
+      "originalText": "He had discovered that he was a mirror for the rest of the people, a mirror in which he could see himself.",
+      "words": [
+        {
+          "id": "w_603",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_604",
+          "text": "had",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_605",
+          "text": "discovered",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_606",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_607",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_608",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_609",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_610",
+          "text": "mirror",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_611",
+          "text": "for",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_612",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_613",
+          "text": "rest",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_614",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_615",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_616",
+          "text": "people",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_617",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_618",
+          "text": "mirror",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_619",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_620",
+          "text": "which",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_621",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_622",
+          "text": "could",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_623",
+          "text": "see",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_624",
+          "text": "himself",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_041",
+      "originalText": "\"Everyone is a mirror,\" he said.",
+      "words": [
+        {
+          "id": "w_625",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_626",
+          "text": "Everyone",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_627",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_628",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_629",
+          "text": "mirror",
+          "suffix": ",",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_630",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_631",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_632",
+          "text": "said",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_042",
+      "originalText": "He saw himself in everyone, but nobody saw him as themselves.",
+      "words": [
+        {
+          "id": "w_633",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_634",
+          "text": "saw",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_635",
+          "text": "himself",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_636",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_637",
+          "text": "everyone",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_638",
+          "text": "but",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_639",
+          "text": "nobody",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_640",
+          "text": "saw",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_641",
+          "text": "him",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_642",
+          "text": "as",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_643",
+          "text": "themselves",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_043",
+      "originalText": "And he realized that everyone was dreaming, but without awareness, without knowing what they really are.",
+      "words": [
+        {
+          "id": "w_644",
+          "text": "And",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_645",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_646",
+          "text": "realized",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_647",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_648",
+          "text": "everyone",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_649",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_650",
+          "text": "dreaming",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_651",
+          "text": "but",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_652",
+          "text": "without",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_653",
+          "text": "awareness",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_654",
+          "text": "without",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_655",
+          "text": "knowing",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_656",
+          "text": "what",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_657",
+          "text": "they",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_658",
+          "text": "really",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_659",
+          "text": "are",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_044",
+      "originalText": "They couldn't see him as themselves because there was a wall of fog or smoke between the mirrors.",
+      "words": [
+        {
+          "id": "w_660",
+          "text": "They",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_661",
+          "text": "couldn't",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_662",
+          "text": "see",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_663",
+          "text": "him",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_664",
+          "text": "as",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_665",
+          "text": "themselves",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_666",
+          "text": "because",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_667",
+          "text": "there",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_668",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_669",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_670",
+          "text": "wall",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_671",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_672",
+          "text": "fog",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_673",
+          "text": "or",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_674",
+          "text": "smoke",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_675",
+          "text": "between",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_676",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_677",
+          "text": "mirrors",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_045",
+      "originalText": "And that wall of fog was made by the interpretation of images of light -- the Dream of humans.",
+      "words": [
+        {
+          "id": "w_678",
+          "text": "And",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_679",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_680",
+          "text": "wall",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_681",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_682",
+          "text": "fog",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_683",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_684",
+          "text": "made",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_685",
+          "text": "by",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_686",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_687",
+          "text": "interpretation",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_688",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_689",
+          "text": "images",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_690",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_691",
+          "text": "light",
+          "suffix": " -- ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_692",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_693",
+          "text": "Dream",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_694",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_695",
+          "text": "humans",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_046",
+      "originalText": "Then he knew that he would soon forget all that he had learned.",
+      "words": [
+        {
+          "id": "w_696",
+          "text": "Then",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_697",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_698",
+          "text": "knew",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_699",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_700",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_701",
+          "text": "would",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_702",
+          "text": "soon",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_703",
+          "text": "forget",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_704",
+          "text": "all",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_705",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_706",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_707",
+          "text": "had",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_708",
+          "text": "learned",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_047",
+      "originalText": "He wanted to remember all the visions he had had, so he decided to call himself the Smokey Mirror so that he would always know that matter is a mirror and the smoke in-between is what keeps us from knowing what we are.",
+      "words": [
+        {
+          "id": "w_709",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_710",
+          "text": "wanted",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_711",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_712",
+          "text": "remember",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_713",
+          "text": "all",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_714",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_715",
+          "text": "visions",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_716",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_717",
+          "text": "had",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_718",
+          "text": "had",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_719",
+          "text": "so",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_720",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_721",
+          "text": "decided",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_722",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_723",
+          "text": "call",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_724",
+          "text": "himself",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_725",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_726",
+          "text": "Smokey",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_727",
+          "text": "Mirror",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_728",
+          "text": "so",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_729",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_730",
+          "text": "he",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_731",
+          "text": "would",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_732",
+          "text": "always",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_733",
+          "text": "know",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_734",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_735",
+          "text": "matter",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_736",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_737",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_738",
+          "text": "mirror",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_739",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_740",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_741",
+          "text": "smoke",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_742",
+          "text": "in-between",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_743",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_744",
+          "text": "what",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_745",
+          "text": "keeps",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_746",
+          "text": "us",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_747",
+          "text": "from",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_748",
+          "text": "knowing",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_749",
+          "text": "what",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_750",
+          "text": "we",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_751",
+          "text": "are",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_048",
+      "originalText": "He said, \"Iam the Smokey Mirror, because Iam looking at myself in all of you, but we don't recognize each other because of the smoke in-between us.",
+      "words": [
+        {
+          "id": "w_752",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_753",
+          "text": "said",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_754",
+          "text": "\"",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_755",
+          "text": "Iam",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_756",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_757",
+          "text": "Smokey",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_758",
+          "text": "Mirror",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_759",
+          "text": "because",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_760",
+          "text": "Iam",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_761",
+          "text": "looking",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_762",
+          "text": "at",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_763",
+          "text": "myself",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_764",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_765",
+          "text": "all",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_766",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_767",
+          "text": "you",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_768",
+          "text": "but",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_769",
+          "text": "we",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_770",
+          "text": "don't",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_771",
+          "text": "recognize",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_772",
+          "text": "each",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_773",
+          "text": "other",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_774",
+          "text": "because",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_775",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_776",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_777",
+          "text": "smoke",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_778",
+          "text": "in-between",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_779",
+          "text": "us",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_049",
+      "originalText": "That smoke is the Dream, and the mirror is you, the dreamer.\"",
+      "words": [
+        {
+          "id": "w_780",
+          "text": "That",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_781",
+          "text": "smoke",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_782",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_783",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_784",
+          "text": "Dream",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_785",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_786",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_787",
+          "text": "mirror",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_788",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_789",
+          "text": "you",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_790",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_791",
+          "text": "dreamer",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_792",
+          "text": "\"",
+          "suffix": "",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2682 @@
+{
+  "bookId": "book_003",
+  "chapterId": "chapter_016",
+  "chapterTitle": "Section 16",
+  "chapterIndex": 15,
+  "sentences": [
+    {
+      "sentenceId": "s_001",
+      "originalText": "A LSO FROM A MBER -A LLEN P UBLISHING\nThe Four Agreements Companion Book by don Miguel Ruiz *\nAdditional insights, practice ideas, questions and answers about applying The Four Agreements, and true stories from people who have already transformed their lives.",
+      "words": [
+        {
+          "id": "w_001",
+          "text": "A",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_002",
+          "text": "LSO",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_003",
+          "text": "FROM",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_004",
+          "text": "A",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_005",
+          "text": "MBER",
+          "suffix": " -",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_006",
+          "text": "A",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_007",
+          "text": "LLEN",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_008",
+          "text": "P",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_009",
+          "text": "UBLISHING",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_010",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_011",
+          "text": "Four",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_012",
+          "text": "Agreements",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_013",
+          "text": "Companion",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_014",
+          "text": "Book",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_015",
+          "text": "by",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_016",
+          "text": "don",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_017",
+          "text": "Miguel",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_018",
+          "text": "Ruiz",
+          "suffix": " *\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_019",
+          "text": "Additional",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_020",
+          "text": "insights",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_021",
+          "text": "practice",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_022",
+          "text": "ideas",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_023",
+          "text": "questions",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_024",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_025",
+          "text": "answers",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_026",
+          "text": "about",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_027",
+          "text": "applying",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_028",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_029",
+          "text": "Four",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_030",
+          "text": "Agreements",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_031",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_032",
+          "text": "true",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_033",
+          "text": "stories",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_034",
+          "text": "from",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_035",
+          "text": "people",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_036",
+          "text": "who",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_037",
+          "text": "have",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_038",
+          "text": "already",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_039",
+          "text": "transformed",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_040",
+          "text": "their",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_041",
+          "text": "lives",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_002",
+      "originalText": "The Four Agreements Gift Edition by don Miguel Ruiz *\nAlinen-bound hardcover edition of this classic bestseller, with two-color printing and a silk ribbon marker.",
+      "words": [
+        {
+          "id": "w_042",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_043",
+          "text": "Four",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_044",
+          "text": "Agreements",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_045",
+          "text": "Gift",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_046",
+          "text": "Edition",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_047",
+          "text": "by",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_048",
+          "text": "don",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_049",
+          "text": "Miguel",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_050",
+          "text": "Ruiz",
+          "suffix": " *\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_051",
+          "text": "Alinen-bound",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_052",
+          "text": "hardcover",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_053",
+          "text": "edition",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_054",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_055",
+          "text": "this",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_056",
+          "text": "classic",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_057",
+          "text": "bestseller",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_058",
+          "text": "with",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_059",
+          "text": "two-color",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_060",
+          "text": "printing",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_061",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_062",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_063",
+          "text": "silk",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_064",
+          "text": "ribbon",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_065",
+          "text": "marker",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_003",
+      "originalText": "An ideal gift for a special friend.",
+      "words": [
+        {
+          "id": "w_066",
+          "text": "An",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_067",
+          "text": "ideal",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_068",
+          "text": "gift",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_069",
+          "text": "for",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_070",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_071",
+          "text": "special",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_072",
+          "text": "friend",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_004",
+      "originalText": "Also available in audiobook.",
+      "words": [
+        {
+          "id": "w_073",
+          "text": "Also",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_074",
+          "text": "available",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_075",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_076",
+          "text": "audiobook",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_005",
+      "originalText": "Toltec Wisdom Card Decks by don Miguel Ruiz\nEach card deck contains 48 beautifully illustrated cards with pearls of wisdom from The Four Agreements , The Mastery of Love , and The Voice of Knowledge .",
+      "words": [
+        {
+          "id": "w_077",
+          "text": "Toltec",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_078",
+          "text": "Wisdom",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_079",
+          "text": "Card",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_080",
+          "text": "Decks",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_081",
+          "text": "by",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_082",
+          "text": "don",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_083",
+          "text": "Miguel",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_084",
+          "text": "Ruiz",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_085",
+          "text": "Each",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_086",
+          "text": "card",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_087",
+          "text": "deck",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_088",
+          "text": "contains",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_089",
+          "text": "48",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_090",
+          "text": "beautifully",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_091",
+          "text": "illustrated",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_092",
+          "text": "cards",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_093",
+          "text": "with",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_094",
+          "text": "pearls",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_095",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_096",
+          "text": "wisdom",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_097",
+          "text": "from",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_098",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_099",
+          "text": "Four",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_100",
+          "text": "Agreements",
+          "suffix": " , ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_101",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_102",
+          "text": "Mastery",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_103",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_104",
+          "text": "Love",
+          "suffix": " , ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_105",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_106",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_107",
+          "text": "Voice",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_108",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_109",
+          "text": "Knowledge",
+          "suffix": " .",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_006",
+      "originalText": "Prayers: A Communion with our Creator by don Miguel Ruiz *\nAbeautiful collection of prayers, guided meditations, and powerful prose that will inspire and transform your life.",
+      "words": [
+        {
+          "id": "w_110",
+          "text": "Prayers",
+          "suffix": ": ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_111",
+          "text": "A",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_112",
+          "text": "Communion",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_113",
+          "text": "with",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_114",
+          "text": "our",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_115",
+          "text": "Creator",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_116",
+          "text": "by",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_117",
+          "text": "don",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_118",
+          "text": "Miguel",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_119",
+          "text": "Ruiz",
+          "suffix": " *\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_120",
+          "text": "Abeautiful",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_121",
+          "text": "collection",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_122",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_123",
+          "text": "prayers",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_124",
+          "text": "guided",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_125",
+          "text": "meditations",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_126",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_127",
+          "text": "powerful",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_128",
+          "text": "prose",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_129",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_130",
+          "text": "will",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_131",
+          "text": "inspire",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_132",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_133",
+          "text": "transform",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_134",
+          "text": "your",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_135",
+          "text": "life",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_007",
+      "originalText": "The Voice of Knowledge by don Miguel Ruiz *\nRuiz transforms complex human issues into simple common sense.",
+      "words": [
+        {
+          "id": "w_136",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_137",
+          "text": "Voice",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_138",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_139",
+          "text": "Knowledge",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_140",
+          "text": "by",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_141",
+          "text": "don",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_142",
+          "text": "Miguel",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_143",
+          "text": "Ruiz",
+          "suffix": " *\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_144",
+          "text": "Ruiz",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_145",
+          "text": "transforms",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_146",
+          "text": "complex",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_147",
+          "text": "human",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_148",
+          "text": "issues",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_149",
+          "text": "into",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_150",
+          "text": "simple",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_151",
+          "text": "common",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_152",
+          "text": "sense",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_008",
+      "originalText": "He tells us that all of our emotional suffering is because we believe in lies -- mainly about ourselves.",
+      "words": [
+        {
+          "id": "w_153",
+          "text": "He",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_154",
+          "text": "tells",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_155",
+          "text": "us",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_156",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_157",
+          "text": "all",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_158",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_159",
+          "text": "our",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_160",
+          "text": "emotional",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_161",
+          "text": "suffering",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_162",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_163",
+          "text": "because",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_164",
+          "text": "we",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_165",
+          "text": "believe",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_166",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_167",
+          "text": "lies",
+          "suffix": " -- ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_168",
+          "text": "mainly",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_169",
+          "text": "about",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_170",
+          "text": "ourselves",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_009",
+      "originalText": "Also available in audiobook.",
+      "words": [
+        {
+          "id": "w_171",
+          "text": "Also",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_172",
+          "text": "available",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_173",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_174",
+          "text": "audiobook",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_010",
+      "originalText": "The Mastery of Love by don Miguel Ruiz *\nRuiz shows us how to heal our emotional wounds, recover the joy and freedom that are our birthright, and restore the spirit of playfulness that is vital to loving relationships.",
+      "words": [
+        {
+          "id": "w_175",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_176",
+          "text": "Mastery",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_177",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_178",
+          "text": "Love",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_179",
+          "text": "by",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_180",
+          "text": "don",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_181",
+          "text": "Miguel",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_182",
+          "text": "Ruiz",
+          "suffix": " *\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_183",
+          "text": "Ruiz",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_184",
+          "text": "shows",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_185",
+          "text": "us",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_186",
+          "text": "how",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_187",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_188",
+          "text": "heal",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_189",
+          "text": "our",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_190",
+          "text": "emotional",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_191",
+          "text": "wounds",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_192",
+          "text": "recover",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_193",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_194",
+          "text": "joy",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_195",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_196",
+          "text": "freedom",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_197",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_198",
+          "text": "are",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_199",
+          "text": "our",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_200",
+          "text": "birthright",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_201",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_202",
+          "text": "restore",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_203",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_204",
+          "text": "spirit",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_205",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_206",
+          "text": "playfulness",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_207",
+          "text": "that",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_208",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_209",
+          "text": "vital",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_210",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_211",
+          "text": "loving",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_212",
+          "text": "relationships",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_011",
+      "originalText": "Available in paperback, cloth gift edition, and audiobook.",
+      "words": [
+        {
+          "id": "w_213",
+          "text": "Available",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_214",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_215",
+          "text": "paperback",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_216",
+          "text": "cloth",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_217",
+          "text": "gift",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_218",
+          "text": "edition",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_219",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_220",
+          "text": "audiobook",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_012",
+      "originalText": "The Fifth Agreement by don Miguel Ruiz and don Jose Ruiz\nIn this long-awaited sequel to The Four Agreements , don Miguel Ruiz collaborates with his son, don Jose Ruiz, to offer another powerful agreement for transforming our lives.",
+      "words": [
+        {
+          "id": "w_221",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_222",
+          "text": "Fifth",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_223",
+          "text": "Agreement",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_224",
+          "text": "by",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_225",
+          "text": "don",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_226",
+          "text": "Miguel",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_227",
+          "text": "Ruiz",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_228",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_229",
+          "text": "don",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_230",
+          "text": "Jose",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_231",
+          "text": "Ruiz",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_232",
+          "text": "In",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_233",
+          "text": "this",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_234",
+          "text": "long-awaited",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_235",
+          "text": "sequel",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_236",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_237",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_238",
+          "text": "Four",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_239",
+          "text": "Agreements",
+          "suffix": " , ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_240",
+          "text": "don",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_241",
+          "text": "Miguel",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_242",
+          "text": "Ruiz",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_243",
+          "text": "collaborates",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_244",
+          "text": "with",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_245",
+          "text": "his",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_246",
+          "text": "son",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_247",
+          "text": "don",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_248",
+          "text": "Jose",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_249",
+          "text": "Ruiz",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_250",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_251",
+          "text": "offer",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_252",
+          "text": "another",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_253",
+          "text": "powerful",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_254",
+          "text": "agreement",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_255",
+          "text": "for",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_256",
+          "text": "transforming",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_257",
+          "text": "our",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_258",
+          "text": "lives",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_013",
+      "originalText": "The fifth agreement encourages us to see the truth, to recover our authenticity, and to change the message we deliver not only to ourselves, but to everyone around us.",
+      "words": [
+        {
+          "id": "w_259",
+          "text": "The",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_260",
+          "text": "fifth",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_261",
+          "text": "agreement",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_262",
+          "text": "encourages",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_263",
+          "text": "us",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_264",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_265",
+          "text": "see",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_266",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_267",
+          "text": "truth",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_268",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_269",
+          "text": "recover",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_270",
+          "text": "our",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_271",
+          "text": "authenticity",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_272",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_273",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_274",
+          "text": "change",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_275",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_276",
+          "text": "message",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_277",
+          "text": "we",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_278",
+          "text": "deliver",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_279",
+          "text": "not",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_280",
+          "text": "only",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_281",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_282",
+          "text": "ourselves",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_283",
+          "text": "but",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_284",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_285",
+          "text": "everyone",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_286",
+          "text": "around",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_287",
+          "text": "us",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_014",
+      "originalText": "For a free catalog of Amber-Allen titles, call or write:\nA MBER -A LLEN P UBLISHING\nP.O.",
+      "words": [
+        {
+          "id": "w_288",
+          "text": "For",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_289",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_290",
+          "text": "free",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_291",
+          "text": "catalog",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_292",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_293",
+          "text": "Amber-Allen",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_294",
+          "text": "titles",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_295",
+          "text": "call",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_296",
+          "text": "or",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_297",
+          "text": "write",
+          "suffix": ":\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_298",
+          "text": "A",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_299",
+          "text": "MBER",
+          "suffix": " -",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_300",
+          "text": "A",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_301",
+          "text": "LLEN",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_302",
+          "text": "P",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_303",
+          "text": "UBLISHING",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_304",
+          "text": "P",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_305",
+          "text": "O",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_015",
+      "originalText": "Box 6657\nSan Rafael, California 94903-0657\n(800) 624-8855\nVisit us online: www.amberallen.com\n* Also available in Spanish",
+      "words": [
+        {
+          "id": "w_306",
+          "text": "Box",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_307",
+          "text": "6657",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_308",
+          "text": "San",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_309",
+          "text": "Rafael",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_310",
+          "text": "California",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_311",
+          "text": "94903-0657",
+          "suffix": "\n(",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_312",
+          "text": "800",
+          "suffix": ") ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_313",
+          "text": "624-8855",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_314",
+          "text": "Visit",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_315",
+          "text": "us",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_316",
+          "text": "online",
+          "suffix": ": ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_317",
+          "text": "www",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_318",
+          "text": "amberallen",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_319",
+          "text": "com",
+          "suffix": "\n* ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_320",
+          "text": "Also",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_321",
+          "text": "available",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_322",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_323",
+          "text": "Spanish",
+          "suffix": "",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    }
+  ]
+}

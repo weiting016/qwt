@@ -1,0 +1,87 @@
+{
+  "bookId": "book_003",
+  "title": "The Four Agreements: A Practical Guide to Personal Freedom",
+  "author": "Don Miguel Ruiz",
+  "chapters": [
+    {
+      "chapterId": "chapter_001",
+      "title": "Section 1",
+      "index": 0
+    },
+    {
+      "chapterId": "chapter_002",
+      "title": "THEFOURAGREEMENTS",
+      "index": 1
+    },
+    {
+      "chapterId": "chapter_003",
+      "title": "Section 3",
+      "index": 2
+    },
+    {
+      "chapterId": "chapter_004",
+      "title": "Section 4",
+      "index": 3
+    },
+    {
+      "chapterId": "chapter_005",
+      "title": "The Toltec",
+      "index": 4
+    },
+    {
+      "chapterId": "chapter_006",
+      "title": "The Smokey Mirror",
+      "index": 5
+    },
+    {
+      "chapterId": "chapter_007",
+      "title": "Section 7",
+      "index": 6
+    },
+    {
+      "chapterId": "chapter_008",
+      "title": "Domestication and the Dream of the Planet",
+      "index": 7
+    },
+    {
+      "chapterId": "chapter_009",
+      "title": "Be Impeccable with Your Word",
+      "index": 8
+    },
+    {
+      "chapterId": "chapter_010",
+      "title": "Don’t Take Anything Personally",
+      "index": 9
+    },
+    {
+      "chapterId": "chapter_011",
+      "title": "Don’t Make Assumptions",
+      "index": 10
+    },
+    {
+      "chapterId": "chapter_012",
+      "title": "Always Do Your Best",
+      "index": 11
+    },
+    {
+      "chapterId": "chapter_013",
+      "title": "Breaking Old Agreements",
+      "index": 12
+    },
+    {
+      "chapterId": "chapter_014",
+      "title": "Heaven on Earth",
+      "index": 13
+    },
+    {
+      "chapterId": "chapter_015",
+      "title": "Prayers",
+      "index": 14
+    },
+    {
+      "chapterId": "chapter_016",
+      "title": "Section 16",
+      "index": 15
+    }
+  ]
+}

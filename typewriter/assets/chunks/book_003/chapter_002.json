@@ -1,0 +1,166 @@
+{
+  "bookId": "book_003",
+  "chapterId": "chapter_002",
+  "chapterTitle": "THEFOURAGREEMENTS",
+  "chapterIndex": 1,
+  "sentences": [
+    {
+      "sentenceId": "s_001",
+      "originalText": "Wisdom Book\nDON M IGUEL R UIZ\nA MBER -A LLEN P UBLISHING\nS AN R AFAEL , C ALIFORNIA",
+      "words": [
+        {
+          "id": "w_001",
+          "text": "Wisdom",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_002",
+          "text": "Book",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_003",
+          "text": "DON",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_004",
+          "text": "M",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_005",
+          "text": "IGUEL",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_006",
+          "text": "R",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_007",
+          "text": "UIZ",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_008",
+          "text": "A",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_009",
+          "text": "MBER",
+          "suffix": " -",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_010",
+          "text": "A",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_011",
+          "text": "LLEN",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_012",
+          "text": "P",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_013",
+          "text": "UBLISHING",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_014",
+          "text": "S",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_015",
+          "text": "AN",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_016",
+          "text": "R",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_017",
+          "text": "AFAEL",
+          "suffix": " , ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_018",
+          "text": "C",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_019",
+          "text": "ALIFORNIA",
+          "suffix": "",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    }
+  ]
+}
