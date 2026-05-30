@@ -11,6 +11,17 @@ export const useNavigationStore = defineStore('navigation', () => {
   const isLoading = ref(false)
   const error = ref<string | null>(null)
   const sidebarCollapsed = ref(false)
+  const difficulty = ref('cet4')
+  const difficultyLevels = ref<{ id: string; label: string; order: number }[]>([])
+
+  async function fetchDifficultyLevels() {
+    try {
+      const res = await fetch('/api/difficulty-levels')
+      if (res.ok) {
+        difficultyLevels.value = await res.json()
+      }
+    } catch {}
+  }
 
   const currentBook = computed(() =>
     books.value.find(b => b.bookId === currentBookId.value) ?? null
@@ -67,13 +78,20 @@ export const useNavigationStore = defineStore('navigation', () => {
     isLoading.value = true
     error.value = null
     try {
-      const res = await fetch(`/api/books/${currentBookId.value}/chapters/${chapterId}`)
+      const res = await fetch(`/api/books/${currentBookId.value}/chapters/${chapterId}?difficulty=${difficulty.value}`)
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
       currentChapterData.value = await res.json()
     } catch (e: any) {
       error.value = e.message
     } finally {
       isLoading.value = false
+    }
+  }
+
+  async function setDifficulty(level: string) {
+    difficulty.value = level
+    if (currentBookId.value && currentChapterId.value) {
+      await selectChapter(currentChapterId.value)
     }
   }
 
@@ -87,8 +105,12 @@ export const useNavigationStore = defineStore('navigation', () => {
     isLoading,
     error,
     sidebarCollapsed,
+    difficulty,
+    difficultyLevels,
     fetchBooks,
+    fetchDifficultyLevels,
     selectBook,
     selectChapter,
+    setDifficulty,
   }
 })

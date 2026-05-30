@@ -30,6 +30,15 @@
           <span class="stat">{{ navStore.currentChapterData?.chapterTitle }}</span>
           <span class="stat">{{ typedWords }} / {{ totalWords }}</span>
           <span class="stat">{{ Math.round(progress * 100) }}%</span>
+          <select
+            class="difficulty-select"
+            :value="navStore.difficulty"
+            @change="navStore.setDifficulty(($event.target as HTMLSelectElement).value)"
+          >
+            <option v-for="level in navStore.difficultyLevels" :key="level.id" :value="level.id">
+              {{ level.label }}
+            </option>
+          </select>
         </div>
 
         <!-- Book Reading Area -->
@@ -190,6 +199,7 @@ watch([() => store.typedWords, () => store.currentSentenceIndex, () => store.cur
 })
 
 onMounted(() => {
+  navStore.fetchDifficultyLevels()
   navStore.fetchBooks()
 })
 
@@ -260,6 +270,28 @@ function restart() {
 
 .stat {
   font-variant-numeric: tabular-nums;
+}
+
+.difficulty-select {
+  margin-left: auto;
+  padding: 2px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  color: #666;
+  background: #fff;
+  cursor: pointer;
+  font-family: inherit;
+  outline: none;
+}
+
+.difficulty-select:hover {
+  border-color: var(--accent-current, #2563eb);
+}
+
+.difficulty-select:focus {
+  border-color: var(--accent-current, #2563eb);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
 }
 
 /* Book Reading Area */
