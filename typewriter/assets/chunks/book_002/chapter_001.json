@@ -1,0 +1,930 @@
+{
+  "bookId": "book_002",
+  "chapterId": "chapter_001",
+  "chapterTitle": "By Joseph Murphy",
+  "chapterIndex": 0,
+  "sentences": [
+    {
+      "sentenceId": "s_001",
+      "originalText": "©2007 Wilder Publications\nThis book is a product of its time and does not reflect the same values as it would if it were written today.",
+      "words": [
+        {
+          "id": "w_001",
+          "text": "2007",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_002",
+          "text": "Wilder",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_003",
+          "text": "Publications",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_004",
+          "text": "This",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_005",
+          "text": "book",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_006",
+          "text": "is",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_007",
+          "text": "a",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_008",
+          "text": "product",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_009",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_010",
+          "text": "its",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_011",
+          "text": "time",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_012",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_013",
+          "text": "does",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_014",
+          "text": "not",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_015",
+          "text": "reflect",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_016",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_017",
+          "text": "same",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_018",
+          "text": "values",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_019",
+          "text": "as",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_020",
+          "text": "it",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_021",
+          "text": "would",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_022",
+          "text": "if",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_023",
+          "text": "it",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_024",
+          "text": "were",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_025",
+          "text": "written",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_026",
+          "text": "today",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_002",
+      "originalText": "Parents might wish to discuss with their children how views on race, gender, sexuality, ethnicity, and interpersonal relations have changed since this book was written before allowing them to read this classic work.",
+      "words": [
+        {
+          "id": "w_027",
+          "text": "Parents",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_028",
+          "text": "might",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_029",
+          "text": "wish",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_030",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_031",
+          "text": "discuss",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_032",
+          "text": "with",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_033",
+          "text": "their",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_034",
+          "text": "children",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_035",
+          "text": "how",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_036",
+          "text": "views",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_037",
+          "text": "on",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_038",
+          "text": "race",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_039",
+          "text": "gender",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_040",
+          "text": "sexuality",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_041",
+          "text": "ethnicity",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_042",
+          "text": "and",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_043",
+          "text": "interpersonal",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_044",
+          "text": "relations",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_045",
+          "text": "have",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_046",
+          "text": "changed",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_047",
+          "text": "since",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_048",
+          "text": "this",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_049",
+          "text": "book",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_050",
+          "text": "was",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_051",
+          "text": "written",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_052",
+          "text": "before",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_053",
+          "text": "allowing",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_054",
+          "text": "them",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_055",
+          "text": "to",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_056",
+          "text": "read",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_057",
+          "text": "this",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_058",
+          "text": "classic",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_059",
+          "text": "work",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_003",
+      "originalText": "All rights reserved.",
+      "words": [
+        {
+          "id": "w_060",
+          "text": "All",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_061",
+          "text": "rights",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_062",
+          "text": "reserved",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_004",
+      "originalText": "Printed in the United States of America.",
+      "words": [
+        {
+          "id": "w_063",
+          "text": "Printed",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_064",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_065",
+          "text": "the",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_066",
+          "text": "United",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_067",
+          "text": "States",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_068",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_069",
+          "text": "America",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_005",
+      "originalText": "No part of this book may be used or reproduced in any manner without written permission except for brief quotations for review purposes only.",
+      "words": [
+        {
+          "id": "w_070",
+          "text": "No",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_071",
+          "text": "part",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_072",
+          "text": "of",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_073",
+          "text": "this",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_074",
+          "text": "book",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_075",
+          "text": "may",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_076",
+          "text": "be",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_077",
+          "text": "used",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_078",
+          "text": "or",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_079",
+          "text": "reproduced",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_080",
+          "text": "in",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_081",
+          "text": "any",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_082",
+          "text": "manner",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_083",
+          "text": "without",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_084",
+          "text": "written",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_085",
+          "text": "permission",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_086",
+          "text": "except",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_087",
+          "text": "for",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_088",
+          "text": "brief",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_089",
+          "text": "quotations",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_090",
+          "text": "for",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_091",
+          "text": "review",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_092",
+          "text": "purposes",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_093",
+          "text": "only",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_006",
+      "originalText": "Wilder Publications, LLC.",
+      "words": [
+        {
+          "id": "w_094",
+          "text": "Wilder",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_095",
+          "text": "Publications",
+          "suffix": ", ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_096",
+          "text": "LLC",
+          "suffix": ".",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    },
+    {
+      "sentenceId": "s_007",
+      "originalText": "PO Box 3005\nRadford VA 24143-3005\nISBN 10: 1-60459-081-5\nISBN 13: 978-1-60459-081-4\nFirst Edition",
+      "words": [
+        {
+          "id": "w_097",
+          "text": "PO",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_098",
+          "text": "Box",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_099",
+          "text": "3005",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_100",
+          "text": "Radford",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_101",
+          "text": "VA",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_102",
+          "text": "24143-3005",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_103",
+          "text": "ISBN",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_104",
+          "text": "10",
+          "suffix": ": ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_105",
+          "text": "1-60459-081-5",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_106",
+          "text": "ISBN",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_107",
+          "text": "13",
+          "suffix": ": ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_108",
+          "text": "978-1-60459-081-4",
+          "suffix": "\n",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_109",
+          "text": "First",
+          "suffix": " ",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        },
+        {
+          "id": "w_110",
+          "text": "Edition",
+          "suffix": "",
+          "isBasic": true,
+          "translation": null,
+          "phonetic": null
+        }
+      ]
+    }
+  ]
+}

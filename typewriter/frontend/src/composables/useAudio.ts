@@ -1,5 +1,6 @@
 export function useAudio() {
   function speak(text: string) {
+    if (localStorage.getItem('tw_sound_enabled') === 'false') return
     if ('speechSynthesis' in window) {
       window.speechSynthesis.cancel()
       const utterance = new SpeechSynthesisUtterance(text)

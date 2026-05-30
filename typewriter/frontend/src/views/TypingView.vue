@@ -1,6 +1,7 @@
 <template>
   <div class="typing-view">
     <Sidebar />
+    <DictPanel />
 
     <div class="main-content" :class="{ 'sidebar-collapsed': navStore.sidebarCollapsed }">
       <!-- Loading state -->
@@ -20,25 +21,28 @@
 
       <!-- Typing content -->
       <template v-else>
-        <!-- Progress Bar -->
-        <div class="progress-bar-container">
-          <div class="progress-bar" :style="{ width: (progress * 100) + '%' }"></div>
-        </div>
-
-        <!-- Stats -->
-        <div class="stats-bar">
-          <span class="stat">{{ navStore.currentChapterData?.chapterTitle }}</span>
-          <span class="stat">{{ typedWords }} / {{ totalWords }}</span>
-          <span class="stat">{{ Math.round(progress * 100) }}%</span>
-          <select
-            class="difficulty-select"
-            :value="navStore.difficulty"
-            @change="navStore.setDifficulty(($event.target as HTMLSelectElement).value)"
-          >
-            <option v-for="level in navStore.difficultyLevels" :key="level.id" :value="level.id">
-              {{ level.label }}
-            </option>
-          </select>
+        <!-- Sticky Top Bar -->
+        <div class="top-bar">
+          <div class="progress-track">
+            <div class="progress-bar" :style="{ width: (progress * 100) + '%' }"></div>
+          </div>
+          <div class="stats-bar">
+            <span class="stat">{{ navStore.currentChapterData?.chapterTitle }}</span>
+            <span class="stat">{{ typedWords }} / {{ totalWords }}</span>
+            <span class="stat">{{ Math.round(progress * 100) }}%</span>
+            <select
+              class="difficulty-select"
+              :value="navStore.difficulty"
+              @change="navStore.setDifficulty(($event.target as HTMLSelectElement).value)"
+            >
+              <option v-for="level in navStore.difficultyLevels" :key="level.id" :value="level.id">
+                {{ level.label }}
+              </option>
+            </select>
+            <button class="sound-btn" @click="toggleSound" :title="soundEnabled ? '关闭声音' : '开启声音'">
+              {{ soundEnabled ? '🔊' : '🔇' }}
+            </button>
+          </div>
         </div>
 
         <!-- Book Reading Area -->
@@ -110,6 +114,7 @@ import { useProgressStore } from '@/stores/progress'
 import { useTypingEngine } from '@/composables/useTypingEngine'
 import TypingLine from '@/components/TypingLine.vue'
 import Sidebar from '@/components/Sidebar.vue'
+import DictPanel from '@/components/DictPanel.vue'
 
 const store = useTypingStore()
 const navStore = useNavigationStore()
@@ -117,6 +122,12 @@ const progressStore = useProgressStore()
 useTypingEngine()
 
 const typingBoxRef = ref<HTMLElement | null>(null)
+const soundEnabled = ref(localStorage.getItem('tw_sound_enabled') !== 'false')
+
+function toggleSound() {
+  soundEnabled.value = !soundEnabled.value
+  localStorage.setItem('tw_sound_enabled', String(soundEnabled.value))
+}
 
 const currentSentenceIndex = computed(() => store.currentSentenceIndex)
 const currentWordIndex = computed(() => store.currentWordIndex)
@@ -218,10 +229,11 @@ function restart() {
 .main-content {
   flex: 1;
   margin-left: 280px;
+  margin-right: 240px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  transition: margin-left 0.25s ease;
+  transition: margin-left 0.25s ease, margin-right 0.25s ease;
 }
 
 .main-content.sidebar-collapsed {
@@ -239,14 +251,20 @@ function restart() {
   color: var(--accent-error, #dc2626);
 }
 
-/* Progress Bar */
-.progress-bar-container {
-  width: 100%;
-  height: 4px;
-  background: var(--bg-secondary, #f5efe6);
+/* Sticky Top Bar */
+.top-bar {
   position: sticky;
   top: 0;
   z-index: 10;
+  background: rgba(250, 246, 240, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #e8e0d4;
+}
+
+.progress-track {
+  width: 100%;
+  height: 3px;
+  background: var(--bg-secondary, #f5efe6);
 }
 
 .progress-bar {
@@ -261,11 +279,12 @@ function restart() {
   width: 100%;
   max-width: 800px;
   display: flex;
-  justify-content: space-between;
+  align-items: center;
   gap: 12px;
-  padding: 10px 24px 0;
+  padding: 8px 24px;
   font-size: 0.78rem;
   color: #aaa;
+  margin: 0 auto;
 }
 
 .stat {
@@ -292,6 +311,21 @@ function restart() {
 .difficulty-select:focus {
   border-color: var(--accent-current, #2563eb);
   box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+.sound-btn {
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 2px 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  line-height: 1;
+  transition: border-color 0.15s;
+}
+
+.sound-btn:hover {
+  border-color: var(--accent-current, #2563eb);
 }
 
 /* Book Reading Area */

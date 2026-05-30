@@ -350,7 +350,7 @@ def tokenize_regex(text: str) -> list[dict]:
     the previous word's suffix.
     """
     sent_pattern = re.compile(
-        r'(?<=[.!?])\s+(?=[A-Z"])|(?<=[.!?]"?)\s*$',
+        r'(?<=[.!?])\s+(?=[A-Z"])|(?<=[.!?])\s*$|(?<=")\s*$',
         re.MULTILINE
     )
     raw_sentences = sent_pattern.split(text)

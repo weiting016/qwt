@@ -23,10 +23,10 @@
         }"
       >{{ word.suffix }}</span>
     </span>
-    <span v-if="!word.isBasic && word.translation" class="word-translation">
+    <!-- <span v-if="!word.isBasic && word.translation" class="word-translation">
       {{ word.translation }}
       <span v-if="word.phonetic" class="word-phonetic">{{ word.phonetic }}</span>
-    </span>
+    </span> -->
   </span>
 </template>
 

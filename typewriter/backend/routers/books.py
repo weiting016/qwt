@@ -27,18 +27,16 @@ DIFFICULTY_LEVELS = [
 # Tags that indicate a word belongs to a level (from easiest to hardest)
 LEVEL_TAGS = ["oxford", "zk", "gk", "cet4", "cet6", "ielts", "toefl", "gre"]
 
-# ── SQLite connection (shared with dictionary.py pattern) ─────────
-_conn: sqlite3.Connection | None = None
+# ── SQLite connection ─────────
+# Create a new connection per call to avoid thread-safety issues with FastAPI
 
 
-def _get_conn() -> sqlite3.Connection:
-    global _conn
-    if _conn is None:
-        if not DB_PATH.exists():
-            return None
-        _conn = sqlite3.connect(str(DB_PATH))
-        _conn.row_factory = sqlite3.Row
-    return _conn
+def _get_conn() -> sqlite3.Connection | None:
+    if not DB_PATH.exists():
+        return None
+    conn = sqlite3.connect(str(DB_PATH))
+    conn.row_factory = sqlite3.Row
+    return conn
 
 
 def _get_word_level(word_text: str, conn: sqlite3.Connection) -> dict | None:
@@ -95,71 +93,55 @@ def _enrich_chapter(data: dict, difficulty: str):
     if conn is None:
         return  # No dictionary available, return as-is
 
-    # Find difficulty order
-    difficulty_order = 3  # default: cet4
-    for level in DIFFICULTY_LEVELS:
-        if level["id"] == difficulty:
-            difficulty_order = level["order"]
-            break
+    try:
+        # Find difficulty order
+        difficulty_order = 3  # default: cet4
+        for level in DIFFICULTY_LEVELS:
+            if level["id"] == difficulty:
+                difficulty_order = level["order"]
+                break
 
-    def _clean_translation(trans: str | None) -> str | None:
-        if not trans:
-            return None
-        # Split by \n to get per-POS entries, take first 2
-        entries = trans.strip().split("\n")
-        picked = []
-        for entry in entries[:2]:
-            # entry like "n. 问题, 询问" or "vt. 激怒, 使发怒"
-            entry = entry.strip()
-            if not entry:
-                continue
-            # Split after POS marker to get meanings
-            # Find the first ". " (POS marker ends)
-            dot_pos = entry.find(". ")
-            if dot_pos >= 0:
-                meanings_str = entry[dot_pos + 2:]
-            else:
-                meanings_str = entry
-            # Take first 2-3 comma-separated meanings
+        def _clean_translation(trans: str | None) -> str | None:
+            if not trans:
+                return None
+            first_line = trans.strip().split("\n")[0].strip()
+            if not first_line:
+                return None
+            dot_pos = first_line.find(". ")
+            meanings_str = first_line[dot_pos + 2:] if dot_pos >= 0 else first_line
             parts = [m.strip() for m in meanings_str.split(",") if m.strip()]
-            if len(parts) > 3:
-                parts = parts[:3]
-            if dot_pos >= 0:
-                picked.append(entry[:dot_pos + 2] + ", ".join(parts))
-            else:
-                picked.append(", ".join(parts))
-        result = "; ".join(picked)
-        return result if result else None
+            return parts[0] if parts else None
 
-    def _clean_phonetic(phonetic: str | None) -> str | None:
-        if not phonetic:
-            return None
-        return f"/{phonetic.strip('/')}/"
+        def _clean_phonetic(phonetic: str | None) -> str | None:
+            if not phonetic:
+                return None
+            return f"/{phonetic.strip('/')}/"
 
-    for sentence in data.get("sentences", []):
-        for word in sentence.get("words", []):
-            word_text = word.get("text", "")
-            # Skip pure punctuation
-            if not re.search(r"[a-zA-Z]", word_text):
-                word["isBasic"] = True
-                word["translation"] = None
-                word["phonetic"] = None
-                continue
+        for sentence in data.get("sentences", []):
+            for word in sentence.get("words", []):
+                word_text = word.get("text", "")
+                if not re.search(r"[a-zA-Z]", word_text):
+                    word["isBasic"] = True
+                    word["translation"] = None
+                    word["phonetic"] = None
+                    continue
 
-            info = _get_word_level(word_text, conn)
-            if info is None:
-                word["isBasic"] = True
-                word["translation"] = None
-                word["phonetic"] = None
-                continue
+                info = _get_word_level(word_text, conn)
+                if info is None:
+                    word["isBasic"] = True
+                    word["translation"] = None
+                    word["phonetic"] = None
+                    continue
 
-            word["isBasic"] = _compute_is_basic(info["level_index"], difficulty_order)
-            if word["isBasic"]:
-                word["translation"] = None
-                word["phonetic"] = None
-            else:
-                word["translation"] = _clean_translation(info["translation"])
-                word["phonetic"] = _clean_phonetic(info["phonetic"])
+                word["isBasic"] = _compute_is_basic(info["level_index"], difficulty_order)
+                if word["isBasic"]:
+                    word["translation"] = None
+                    word["phonetic"] = None
+                else:
+                    word["translation"] = _clean_translation(info["translation"])
+                    word["phonetic"] = _clean_phonetic(info["phonetic"])
+    finally:
+        conn.close()
 
 
 # ── Endpoints ─────────────────────────────────────────────────────
